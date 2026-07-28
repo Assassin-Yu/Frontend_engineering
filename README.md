@@ -1,3 +1,4 @@
+该仓库用于前端项目工程化的实践，以下为vue3项目工程化示例：
 # Vue3 Admin Project
 
 基于 Vue 3 + Vite + TypeScript 的后台管理系统项目。
